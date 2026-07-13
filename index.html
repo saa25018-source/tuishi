@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>幻の伝統茶「石鎚黒茶」の魅力 — 愛媛県西条市</title>
+    <title>石鎚黒茶 — 幻の伝統茶の魅力を未来へ紡ぐ</title>
     <style>
         /* 全体のリセットと基本スタイル */
         *, *::before, *::after {
@@ -12,250 +12,255 @@
         body {
             margin: 0;
             padding: 0;
-            background-color: #f7f5f0;
-            color: #2c2a29;
+            background-color: #f5f2eb; /* 温かみのある伝統的な生成り色 */
+            color: #2c2a29; /* 深みのある墨黒 */
             font-family: "Helvetica Neue", Arial, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
             line-height: 1.8;
             letter-spacing: 0.05em;
             -webkit-font-smoothing: antialiased;
         }
 
-        /* ヘッダー・メインビジュアル */
-        .hero {
-            position: relative;
-            background-color: #2b3323; /* 深みのある茶葉の緑・黒をイメージ */
-            color: #f7f5f0;
-            padding: 100px 20px;
+        /* 1ページの一番上の大見出し */
+        .main-header {
+            background-color: #2b3323; /* 深みのある茶葉の緑 */
+            color: #f5f2eb;
             text-align: center;
-            border-bottom: 4px solid #c5a059; /* 黄金色のアクセント */
+            padding: 60px 20px;
+            border-bottom: 4px solid #c5a059; /* 格調高い金色のアクセント */
         }
-        .hero-inner {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-        .hero-tagline {
-            font-size: 14px;
-            text-transform: uppercase;
-            letter-spacing: 0.3em;
-            color: #c5a059;
-            margin-bottom: 20px;
-            display: block;
-        }
-        .hero-title {
+        .main-title {
             font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
-            font-size: 28px;
-            font-weight: 500;
-            line-height: 1.6;
-            margin: 0 0 40px 0;
+            font-size: 36px;
+            font-weight: 700;
+            margin: 0 0 10px 0;
+            letter-spacing: 0.2em;
         }
-        .hero-title span {
-            display: block;
-            font-size: 18px;
-            color: #e2dacd;
-            margin-top: 15px;
-            font-weight: normal;
-        }
-        .catchphrase-variants {
-            background-color: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(197, 160, 89, 0.3);
-            padding: 20px;
-            margin-top: 40px;
-            border-radius: 2px;
-            text-align: left;
-        }
-        .catchphrase-variants h3 {
-            font-size: 13px;
-            color: #c5a059;
-            margin-top: 0;
-            margin-bottom: 12px;
-            border-bottom: 1px solid rgba(197, 160, 89, 0.2);
-            padding-bottom: 5px;
-        }
-        .catchphrase-variants ul {
-            list-style: none;
-            padding: 0;
-            margin: 0;
+        .main-subtitle {
             font-size: 14px;
-            color: #e2dacd;
-        }
-        .catchphrase-variants li {
-            margin-bottom: 8px;
-            position: relative;
-            padding-left: 15px;
-        }
-        .catchphrase-variants li::before {
-            content: "・";
-            position: absolute;
-            left: 0;
             color: #c5a059;
+            letter-spacing: 0.3em;
+            text-transform: uppercase;
+            margin: 0;
         }
 
-        /* メインコンテンツ */
+        /* メインコンテンツのレイアウト */
         .container {
             max-width: 800px;
             margin: 0 auto;
-            padding: 60px 20px;
+            padding: 50px 20px;
         }
 
-        /* 各セクション共通 */
+        /* 各セクションの装飾 */
         section {
-            margin-bottom: 80px;
-        }
-        section:last-child {
+            background-color: #ffffff; /* 白色のカード型で視認性を確保 */
+            border: 1px solid #e2dacd;
+            padding: 35px;
             margin-bottom: 40px;
+            border-radius: 4px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.02);
         }
         .section-title {
             font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
-            font-size: 22px;
+            font-size: 20px;
             font-weight: 600;
             color: #1a2214;
-            border-left: 3px solid #c5a059;
-            padding-left: 15px;
             margin-top: 0;
-            margin-bottom: 25px;
-            letter-spacing: 0.1em;
+            margin-bottom: 20px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #2b3323;
+            display: inline-block;
         }
-        .section-content {
+
+        /* 説明文の強調用 */
+        .description-text {
             font-size: 15px;
             color: #3c3a39;
             text-align: justify;
+            margin: 0;
         }
-
-        /* 際立たせるキーワード */
         .highlight {
             font-weight: bold;
             color: #2b3323;
             background: linear-gradient(transparent 70%, #e2ebd5 70%);
         }
 
-        /* 愉しみ方のカード風レイアウト（table要素風の清潔な表現） */
-        .pairing-box {
-            background-color: #ffffff;
-            border: 1px solid #e2dacd;
-            padding: 25px;
-            margin-top: 20px;
+        /* リスト（箇条書き）の装飾 */
+        .custom-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
         }
-        .pairing-title {
+        .custom-list li {
+            position: relative;
+            padding-left: 25px;
+            margin-bottom: 15px;
             font-size: 15px;
-            font-weight: bold;
+        }
+        .custom-list li::before {
+            content: "◆";
+            position: absolute;
+            left: 0;
+            color: #c5a059;
+            font-size: 12px;
+            top: 2px;
+        }
+        .custom-list strong {
             color: #2b3323;
-            margin-top: 0;
-            margin-bottom: 10px;
+            display: block;
+            font-size: 16px;
+            margin-bottom: 2px;
         }
 
-        /* フッター・結びの誘導 */
-        .footer-cta {
+        /* 表（table）の装飾 */
+        .info-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        .info-table th, .info-table td {
+            border: 1px solid #e2dacd;
+            padding: 12px 15px;
+            font-size: 14px;
+            text-align: left;
+        }
+        .info-table th {
             background-color: #2b3323;
-            color: #f7f5f0;
+            color: #ffffff;
+            width: 25%;
+            font-weight: 600;
+        }
+        .info-table td {
+            background-color: #faf9f6;
+            color: #3c3a39;
+        }
+
+        /* ボタン配置エリアとボタンの装飾 */
+        .button-group {
             text-align: center;
-            padding: 60px 20px;
-            margin-top: 100px;
-            border-top: 1px solid #c5a059;
+            margin-top: 50px;
         }
-        .cta-text {
-            font-size: 14px;
-            color: #e2dacd;
-            margin-bottom: 30px;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-        .btn-link {
+        .btn {
             display: inline-block;
-            border: 1px solid #c5a059;
-            color: #c5a059;
-            text-decoration: none;
-            padding: 12px 35px;
+            width: 80%;
+            max-width: 340px;
+            padding: 14px 20px;
+            margin: 10px;
             font-size: 14px;
-            letter-spacing: 0.2em;
+            font-weight: bold;
+            letter-spacing: 0.1em;
+            text-decoration: none;
+            text-align: center;
+            border-radius: 4px;
             transition: all 0.3s ease;
-            background: transparent;
         }
-        .btn-link:hover {
-            background-color: #c5a059;
+        /* ボタン①：愛媛県立西条農業高等学校（WEB） */
+        .btn-primary {
+            background-color: #ffffff;
             color: #2b3323;
+            border: 2px solid #2b3323;
         }
-        .copyright {
+        .btn-primary:hover {
+            background-color: #2b3323;
+            color: #ffffff;
+        }
+        /* ボタン②：石鎚黒茶 製造元 BASEショップ */
+        .btn-accent {
+            background-color: #c5a059;
+            color: #ffffff;
+            border: 2px solid #c5a059;
+        }
+        .btn-accent:hover {
+            background-color: #ab853f;
+            border-color: #ab853f;
+        }
+
+        /* フッター */
+        .footer {
+            text-align: center;
+            padding: 40px 20px;
             font-size: 11px;
             color: #8c8a88;
-            margin-top: 40px;
-            letter-spacing: 0.1em;
+            border-top: 1px solid #e2dacd;
+            margin-top: 60px;
         }
     </style>
 </head>
 <body>
 
-    <!-- 1. 【メインコピー】 -->
-    <header class="hero">
-        <div class="hero-inner">
-            <span class="hero-tagline">愛媛県西条市・幻の後発酵茶</span>
-            <h1 class="hero-title">
-                時の雫、満ちる深碧。<br>
-                二段階の発酵が醸す、唯一無二の贅沢。
-                <span>四国・石鎚の懐で守り継がれた、美しき伝統茶。</span>
-            </h1>
-
-            <div class="catchphrase-variants">
-                <h3>【メインコピー：別案のご提案】</h3>
-                <ul>
-                    <li>案二：山と水が育み、匠が紡ぐ。二つの発酵が出逢った「幻の黒」</li>
-                    <li>案三：ひと息ごとに、歴史がほどける。暮らしに寄り添う和の知性。</li>
-                </ul>
-            </div>
-        </div>
+    <!-- 条件：1ページの一番上に大見出し（石鎚黒茶）がある -->
+    <header class="main-header">
+        <h1 class="main-title">石鎚黒茶</h1>
+        <p class="main-subtitle">愛媛県西条市が世界に誇る幻の後発酵茶</p>
     </header>
 
     <div class="container">
         
-        <!-- 2. 【大見出し】幻の伝統茶「石鎚黒茶」の魅力 -->
+        <!-- 条件：その特産品の魅力・特徴の説明文が3文以上ある -->
         <section>
-            <h2 class="section-title">幻の伝統茶「石鎚黒茶」の魅力</h2>
-            <div class="section-content">
-                <p>日本にわずか四つしか現存しない極めて希少な「後発酵茶」、それが石鎚黒茶です。このお茶最大の特徴は、職人の緻密な手仕事によって行われる独自の<span class="highlight">「二段階発酵」</span>にあります。まずは糸状菌（カビ）によってじっくりと、次いで乳酸菌によって豊かな酸味を育む。この独自の営みが、濁りのない黄金色の美しさと、心解きほぐすような爽やかな香り、そして奥深いコクを生み出します。自然と職人の情熱が重なり合って生まれた、まさに五感で味わう至高の芸術品です。</p>
-            </div>
+            <h2 class="section-title">石鎚黒茶の魅力と特徴</h2>
+            <p class="description-text">
+                石鎚黒茶は、日本にわずか4つしか残っていない非常に貴重な伝統の「後発酵茶」です。<br>
+                独自の伝統技法である<span class="highlight">「二段階発酵」</span>（糸状菌による一発酵と、乳酸菌による二発酵）を経て、職人の丁寧な手仕事によって作られています。<br>
+                湯を注ぐと濁りのない美しい黄金色に染まり、独特の爽やかな甘酸っぱさと、まろやかで奥深いコクの余韻を愉しむことができます。
+            </p>
         </section>
 
-        <!-- 3. 【背景と風土】西条の「水」と「山」が育んだ奇跡 -->
+        <!-- 条件：おすすめの食べ方や活用法が箇条書き（リスト）で3つ以上ある -->
         <section>
-            <h2 class="section-title">西条の「水」と「山」が育んだ奇跡</h2>
-            <div class="section-content">
-                <p>石鎚黒茶の故郷は、西日本最高峰である霊峰・石鎚山の麓に広がる愛媛県西条市。この地は、名水百選にも選ばれる清らかな自噴水「うちぬき」が湧き出る水の都です。凛とした山の澄んだ空気と、豊かな大地を巡る伏流水、そして瀬戸内の温暖な気候が、茶葉に力強い生命力を与えます。厳しい自然と、それを愛する人々の暮らし。この恵まれた風土がなくては、二段階の発酵を調和させる繊細な菌たちの働きは決して成立しません。西条という奇跡の土地そのものが、この一杯に凝縮されているのです。</p>
-            </div>
+            <h2 class="section-title">おすすめの愉しみ方・活用法</h2>
+            <ul class="custom-list">
+                <li>
+                    <strong>1. 現代的な和菓子やスイーツとのペアリング</strong>
+                    バターを使った洋風和菓子や、カカオの香るチョコレートと合わせることで、お茶の持つ上品な乳酸由来の酸味が最高のアクセントになります。
+                </li>
+                <li>
+                    <strong>2. ワイングラスで愉しむ極上の冷茶</strong>
+                    じっくりと水出しした石鎚黒茶をワイングラスに注ぐと、爽やかな香りと凛とした酸味が引き立ち、贅沢な食中酒としてもお使いいただけます。
+                </li>
+                <li>
+                    <strong>3. 伝統的な「黒茶粥」としての活用</strong>
+                    愛媛の暮らしの知恵として、石鎚黒茶の香ばしい出汁でご飯を炊き上げる「茶粥」にすると、体に優しくじんわりと染み渡る滋味深い味わいが広がります。
+                </li>
+            </ul>
         </section>
 
-        <!-- 4. 【愉しみ方】日常に寄り添う、和のひととき -->
+        <!-- 条件：表（table）で「旬の時期・主な産地・特徴」などをまとめている -->
         <section>
-            <h2 class="section-title">日常に寄り添う、和のひととき</h2>
-            <div class="section-content">
-                <p>格調高き佇まいを持ちながらも、現代のライフスタイルに心地よく馴染むのが石鎚黒茶の懐の深さです。急須に湯を注げば、甘酸っぱく上品な香りが空間を包み込み、日々の暮らしに穏やかな境界線を引いてくれます。温かい一杯はもちろん、冷やしてワイングラスに注げば、凛とした酸味が引き立つ贅沢な食中酒としても愉しめます。</p>
-                
-                <div class="pairing-box">
-                    <h4 class="pairing-title">おすすめの和モダン・ペアリング</h4>
-                    <p style="margin: 0; font-size: 14px; color: #555;">上品なカカオが香るドライフルーツ入りのチョコレートや、バターを使った現代的な和菓子（あんバター最中など）と合わせることで、石鎚黒茶特有の心地よい乳酸由来の酸味が互いを引き立て合い、洗練されたひとときを演出します。</p>
-                </div>
-            </div>
+            <h2 class="section-title">石鎚黒茶の基本情報</h2>
+            <table class="info-table">
+                <tr>
+                    <th>主な産地</th>
+                    <td>愛媛県西条市（霊峰・石鎚山の麓）</td>
+                </tr>
+                <tr>
+                    <th>旬の時期</th>
+                    <td>夏季（7月〜8月頃に茶葉を収穫・土用干しを経て完成）</td>
+                </tr>
+                <tr>
+                    <th>発酵の特徴</th>
+                    <td>糸状菌（カビ）と乳酸菌による独自の「二段階発酵」</td>
+                </tr>
+                <tr>
+                    <th>味わい</th>
+                    <td>独特の爽やかな酸味と、後味のすっきりとしたまろやかなコク</td>
+                </tr>
+            </table>
         </section>
 
-        <!-- 5. 【結び】伝統を次世代へ紡ぐ -->
-        <section>
-            <h2 class="section-title">伝統を次世代へ紡ぐ</h2>
-            <div class="section-content">
-                <p>かつては時代の荒波の中で途絶えかけた、幻の石鎚黒茶。しかし今、伝統の製法を守り抜こうとする職人たちの情熱と、その価値を愛する人々の手によって、未来への新しい扉が開かれようとしています。このお茶を選ぶこと、そして味わうことは、単なる消費ではなく、日本の美しい手仕事を次世代へと繋ぐ「静かな応援」そのものです。何百年と紡がれてきた歴史の糸を、あなたの日常のひとコマに。今、この物語に触れ、未来へ美しき伝統を共に紡いでみませんか。</p>
-            </div>
-        </section>
+        <!-- 条件：指定のURLが表示されるボタン①・② -->
+        <div class="button-group">
+            <a href="https://ehm-saijo-ah.esnet.ed.jp" class="btn btn-primary" target="_blank" rel="noopener">
+                西条農業高校公式WEBサイト
+            </a>
+            <a href="https://kurocha.buyshop.jp" class="btn btn-accent" target="_blank" rel="noopener">
+                石鎚黒茶 公式オンラインストア
+            </a>
+        </div>
 
     </div>
 
-    <!-- フッター・緩やかな誘導 -->
-    <footer class="footer-cta">
-        <div class="cta-text">
-            伝統と自然が織りなす「石鎚黒茶」の物語をもっと深く。 <br>
-            職人の息吹を感じる現地の風景や、お取り寄せのご案内はこちらから。
-        </div>
-        <a href="#" class="btn-link">物語の続きを見る</a>
-        <div class="copyright">
-            &copy; 2026 石鎚黒茶の魅力を伝える会 / 愛媛県西条市伝統文化継承プロジェクト.
-        </div>
+    <footer class="footer">
+        &copy; 2026 石鎚黒茶の魅力を伝える会 / 愛媛県西条市伝統文化継承プロジェクト.
     </footer>
 
 </body>
