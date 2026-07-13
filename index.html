@@ -18,6 +18,7 @@
             line-height: 1.8;
             letter-spacing: 0.05em;
             -webkit-font-smoothing: antialiased;
+            transition: background-color 0.5s ease, color 0.5s ease;
         }
 
         /* 1ページの一番上の大見出し */
@@ -27,6 +28,7 @@
             text-align: center;
             padding: 60px 20px;
             border-bottom: 4px solid #c5a059; /* 格調高い金色のアクセント */
+            transition: background-color 0.5s ease;
         }
         .main-title {
             font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
@@ -41,6 +43,7 @@
             letter-spacing: 0.3em;
             text-transform: uppercase;
             margin: 0;
+            transition: color 0.5s ease;
         }
 
         /* メインコンテンツのレイアウト */
@@ -58,6 +61,7 @@
             margin-bottom: 40px;
             border-radius: 4px;
             box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+            transition: background-color 0.5s ease, border-color 0.5s ease;
         }
         .section-title {
             font-family: "Yu Mincho", "YuMincho", "Hiragino Mincho ProN", serif;
@@ -69,6 +73,7 @@
             padding-bottom: 10px;
             border-bottom: 2px solid #2b3323;
             display: inline-block;
+            transition: color 0.5s ease, border-color 0.5s ease;
         }
 
         /* 説明文の強調用 */
@@ -77,11 +82,13 @@
             color: #3c3a39;
             text-align: justify;
             margin: 0;
+            transition: color 0.5s ease;
         }
         .highlight {
             font-weight: bold;
             color: #2b3323;
             background: linear-gradient(transparent 70%, #e2ebd5 70%);
+            transition: color 0.5s ease, background 0.5s ease;
         }
 
         /* リスト（箇条書き）の装飾 */
@@ -95,6 +102,7 @@
             padding-left: 25px;
             margin-bottom: 15px;
             font-size: 15px;
+            transition: color 0.5s ease;
         }
         .custom-list li::before {
             content: "◆";
@@ -103,12 +111,14 @@
             color: #c5a059;
             font-size: 12px;
             top: 2px;
+            transition: color 0.5s ease;
         }
         .custom-list strong {
             color: #2b3323;
             display: block;
             font-size: 16px;
             margin-bottom: 2px;
+            transition: color 0.5s ease;
         }
 
         /* 表（table）の装飾 */
@@ -122,6 +132,7 @@
             padding: 12px 15px;
             font-size: 14px;
             text-align: left;
+            transition: background-color 0.5s ease, border-color 0.5s ease, color 0.5s ease;
         }
         .info-table th {
             background-color: #2b3323;
@@ -134,10 +145,32 @@
             color: #3c3a39;
         }
 
+        /* 動的演出用のテーマ切り替えボタン */
+        .theme-switch-container {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .btn-theme {
+            background-color: #c5a059;
+            color: #ffffff;
+            border: none;
+            padding: 10px 24px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 0.1em;
+            cursor: pointer;
+            border-radius: 20px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+        }
+        .btn-theme:hover {
+            background-color: #ab853f;
+        }
+
         /* ボタン配置エリアとボタンの装飾 */
         .button-group {
             text-align: center;
-            margin-top: 50px;
+            margin-top: 40px;
         }
         .btn {
             display: inline-block;
@@ -182,18 +215,76 @@
             color: #8c8a88;
             border-top: 1px solid #e2dacd;
             margin-top: 60px;
+            transition: color 0.5s ease, border-color 0.5s ease;
+        }
+
+        /* JavaScriptで切り替わる夜・深碧（しんぺき）モードのスタイル */
+        body.dark-mode {
+            background-color: #1a1e16;
+            color: #e2dacd;
+        }
+        body.dark-mode .main-header {
+            background-color: #0f130e;
+            border-bottom-color: #ab853f;
+        }
+        body.dark-mode .main-subtitle {
+            color: #ab853f;
+        }
+        body.dark-mode section {
+            background-color: #22281d;
+            border-color: #3d4734;
+        }
+        body.dark-mode .section-title {
+            color: #f5f2eb;
+            border-bottom-color: #ab853f;
+        }
+        body.dark-mode .description-text {
+            color: #d1caa7;
+        }
+        body.dark-mode .highlight {
+            color: #ffffff;
+            background: linear-gradient(transparent 70%, #445438 70%);
+        }
+        body.dark-mode .custom-list li {
+            color: #d1caa7;
+        }
+        body.dark-mode .custom-list li::before {
+            color: #ab853f;
+        }
+        body.dark-mode .custom-list strong {
+            color: #f5f2eb;
+        }
+        body.dark-mode .info-table th, body.dark-mode .info-table td {
+            border-color: #3d4734;
+        }
+        body.dark-mode .info-table th {
+            background-color: #0f130e;
+            color: #f5f2eb;
+        }
+        body.dark-mode .info-table td {
+            background-color: #283023;
+            color: #d1caa7;
+        }
+        body.dark-mode .footer {
+            border-top-color: #3d4734;
+            color: #6e7568;
         }
     </style>
 </head>
 <body>
 
-    <!-- 条件：1ページの一番上に大見出し（石鎚黒茶）がある -->
+    <!-- 条件：1ページの一源上に大見出し（石鎚黒茶）がある -->
     <header class="main-header">
         <h1 class="main-title">石鎚黒茶</h1>
-        <p class="main-subtitle">愛媛県西条市が世界に誇る幻の後発酵茶</p>
+        <p class="main-subtitle" id="subtitle-text">愛媛県西条市が世界に誇る幻の後発酵茶</p>
     </header>
 
     <div class="container">
+
+        <!-- JavaScriptによる動的変化を体験するためのボタン -->
+        <div class="theme-switch-container">
+            <button class="btn-theme" id="theme-toggle-btn" onclick="toggleTheme()">景観を「深碧の夜」に変える</button>
+        </div>
         
         <!-- 条件：その特産品の魅力・特徴の説明文が3文以上ある -->
         <section>
@@ -253,7 +344,7 @@
                 西条農業高校公式WEBサイト
             </a>
             <a href="https://kurocha.buyshop.jp" class="btn btn-accent" target="_blank" rel="noopener">
-                石鎚黒茶 さつき会
+                石鎚黒茶 公式オンラインストア
             </a>
         </div>
 
@@ -263,5 +354,25 @@
         &copy; 2026 石鎚黒茶の魅力を伝える会 / 愛媛県西条市伝統文化継承プロジェクト.
     </footer>
 
+    <!-- JavaScriptによる動的処理 -->
+    <script>
+        function toggleTheme() {
+            // body要素にdark-modeクラスをトグル（追加/削除）
+            const body = document.body;
+            body.classList.toggle('dark-mode');
+            
+            // ボタンのテキストとサブタイトル文字を動的に変更
+            const toggleBtn = document.getElementById('theme-toggle-btn');
+            const subtitleText = document.getElementById('subtitle-text');
+            
+            if (body.classList.contains('dark-mode')) {
+                toggleBtn.textContent = '景観を「黄金の昼」に戻す';
+                subtitleText.textContent = '時の雫、満ちる深碧。心静かに味わう夜のひととき';
+            } else {
+                toggleBtn.textContent = '景観を「深碧の夜」に変える';
+                subtitleText.textContent = '愛媛県西条市が世界に誇る幻の後発酵茶';
+            }
+        }
+    </script>
 </body>
 </html>
